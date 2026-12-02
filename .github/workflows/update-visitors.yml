@@ -1,0 +1,51 @@
+name: Update visitor stats
+
+on:
+  schedule:
+    - cron: "17 14 * * *"   # daily, about 1am Melbourne time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-visitors
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install GA client
+        run: pip install "google-analytics-data>=0.18,<1"
+
+      - name: Export visitors by country
+        env:
+          GA_CREDENTIALS: ${{ secrets.GA_CREDENTIALS }}
+          GA_PROPERTY_ID: ${{ secrets.GA_PROPERTY_ID }}
+          GA_START_DATE: ${{ vars.GA_START_DATE }}
+        run: |
+          if [ -z "$GA_CREDENTIALS" ] || [ -z "$GA_PROPERTY_ID" ]; then
+            echo "::error::Add the GA_CREDENTIALS and GA_PROPERTY_ID repository secrets first."
+            exit 1
+          fi
+          printf '%s' "$GA_CREDENTIALS" > "$RUNNER_TEMP/ga.json"
+          GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/ga.json" python scripts/update_visitors.py
+
+      - name: Commit if changed
+        run: |
+          git add data/visitors.json
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update visitor stats"
+          git push

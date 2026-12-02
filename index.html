@@ -14,7 +14,10 @@
   <link rel="stylesheet" href="./Ziqi Wang's Homepage_files/font.css">
   <link rel="stylesheet" href="./Ziqi Wang's Homepage_files/publications.css">
   <link rel="stylesheet" href="./Ziqi Wang's Homepage_files/style.css?v=5">
+  <link rel="stylesheet" href="./Ziqi Wang's Homepage_files/visitors.css?v=3">
   <script defer src="./Ziqi Wang's Homepage_files/theme-switcher.js?v=2"></script>
+  <script defer src="./Ziqi Wang's Homepage_files/visitors-map-data.js?v=1"></script>
+  <script defer src="./Ziqi Wang's Homepage_files/visitors.js?v=2"></script>
 </head>
 <body class="home-page">
   <nav class="topbar" aria-label="Primary navigation">
@@ -50,6 +53,17 @@
         <a href="https://www.linkedin.com/in/ziqi-wang-b44358261/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
         <a href="https://x.com/wzqiii20" aria-label="X"><i class="fab fa-twitter"></i></a>
       </div>
+
+      <section class="visitors-card" id="visitors" aria-labelledby="visitors-title" hidden>
+        <h2 class="visitors-title" id="visitors-title">Visitors</h2>
+        <div class="visitors-map"></div>
+        <div class="visitors-sum">
+          <div><div class="vis-num" data-vis="total"></div><div class="vis-label">visitors</div></div>
+          <div><div class="vis-num" data-vis="countries"></div><div class="vis-label">countries</div></div>
+        </div>
+        <ol class="visitors-list"></ol>
+        <p class="visitors-foot"></p>
+      </section>
     </aside>
 
     <section class="content">
