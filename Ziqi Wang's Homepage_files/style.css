@@ -113,7 +113,7 @@ p {
   min-width: 168px;
   color: #fff;
   font-family: "Crimson Pro", serif;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: 0;
 }
 
@@ -122,23 +122,15 @@ p {
   text-decoration: none;
 }
 
-.brand-mark {
-  width: 28px;
-  height: 28px;
-  display: inline-grid;
-  place-items: center;
-  flex: 0 0 auto;
-}
-
-.brand-mark img {
-  width: 26px;
-  height: 26px;
-  object-fit: contain;
-  display: block;
-}
-
 .brand-text {
-  font-size: 0.98rem;
+  font-size: 1.45rem;
+  line-height: 1;
+  letter-spacing: 0.015em;
+  transition: opacity 0.2s ease;
+}
+
+.brand-slot:hover .brand-text {
+  opacity: 0.85;
 }
 
 .nav-links {
@@ -734,14 +726,20 @@ h3 {
 
 @media screen and (max-width: 900px) {
   .topbar-inner {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 10px;
-    padding: 12px 20px;
+    gap: 16px;
+    padding: 0 20px;
   }
 
-  .nav-links {
-    justify-content: flex-start;
+  .brand-slot {
+    min-width: 0;
+  }
+
+  .brand-text {
+    font-size: 1.35rem;
+  }
+
+  .nav-links a {
+    padding: 0 10px;
   }
 
   .page-shell {
@@ -765,14 +763,16 @@ h3 {
   }
 
   .topbar-inner {
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 8px 6px;
+    gap: 2px;
+    padding: 10px 8px 6px;
     min-height: 0;
   }
 
-  .brand-slot {
-    display: none;
+  .brand-text {
+    font-size: 1.3rem;
   }
 
   .nav-links {
@@ -782,6 +782,7 @@ h3 {
     flex-wrap: nowrap;
     gap: 0;
     justify-content: center;
+    justify-content: safe center;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scrollbar-width: none;
@@ -796,10 +797,10 @@ h3 {
     flex: 0 0 auto;
     width: auto;
     justify-content: center;
-    padding: 0 4px;
-    min-height: 30px;
+    padding: 0 6px;
+    min-height: 32px;
     border-radius: 5px;
-    font-size: 0.74rem;
+    font-size: 0.86rem;
   }
 
   .theme-toggle {
@@ -917,5 +918,17 @@ h3 {
     width: 34px;
     height: 34px;
     font-size: 0.98rem;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .nav-links a {
+    padding: 0 4px;
+    font-size: 0.8rem;
+  }
+
+  .theme-toggle {
+    flex-basis: 28px;
+    width: 28px;
   }
 }
