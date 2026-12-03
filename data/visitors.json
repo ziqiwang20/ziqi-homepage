@@ -1,5 +1,16 @@
 {
- "updated": "2026-12-02",
- "total": 0,
- "countries": []
+ "updated": "2026-12-03",
+ "total": 17,
+ "countries": [
+  {
+   "code": "AU",
+   "name": "Australia",
+   "visitors": 15
+  },
+  {
+   "code": "FR",
+   "name": "France",
+   "visitors": 1
+  }
+ ]
 }
