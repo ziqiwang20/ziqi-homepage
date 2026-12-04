@@ -1,9 +1,24 @@
-/* Visitor map + flag lollipop widget.
+/* Visitor map + ranked flag list widget.
    Reads data/visitors.json (written daily by .github/workflows/update-visitors.yml).
-   The widget stays hidden until that file exists. Add ?visitors-demo to the URL to preview with sample data. */
+   The widget stays hidden until that file exists. Add ?visitors-demo to the URL to preview with sample data.
+   On wide screens it sits in the left sidebar; on narrow screens it moves to the end of the page, above the footer. */
 (function () {
   var box = document.getElementById("visitors");
   if (!box || typeof VISITOR_MAP === "undefined") return;
+
+  var sidebarHome = box.parentNode;
+  var footer = document.querySelector(".content .site-footer");
+  var narrow = window.matchMedia("(max-width: 900px)");
+  function place() {
+    if (narrow.matches && footer) {
+      if (box.nextSibling !== footer) footer.parentNode.insertBefore(box, footer);
+    } else if (box.parentNode !== sidebarHome) {
+      sidebarHome.appendChild(box);
+    }
+  }
+  place();
+  if (narrow.addEventListener) narrow.addEventListener("change", place);
+  else if (narrow.addListener) narrow.addListener(place);
 
   var M = VISITOR_MAP;
   var SVG_NS = "http://www.w3.org/2000/svg";

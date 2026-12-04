@@ -932,3 +932,14 @@ h3 {
     width: 28px;
   }
 }
+
+/* Phones: hide the name above the navigation; the Home link already leads there. */
+@media screen and (max-width: 560px) {
+  .brand-slot {
+    display: none;
+  }
+
+  .topbar-inner {
+    padding: 6px 8px;
+  }
+}
