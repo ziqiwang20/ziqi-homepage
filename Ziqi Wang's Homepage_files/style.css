@@ -943,3 +943,31 @@ h3 {
     padding: 6px 8px;
   }
 }
+
+/* Tall sidebar on wide screens: slow parallax instead of pinning (see sidebar-scroll.js). */
+@keyframes sidebar-drift {
+  from { transform: translateY(0); }
+  to { transform: translateY(var(--sidebar-drift, 0px)); }
+}
+
+@media screen and (min-width: 901px) {
+  .profile-card.is-drifting {
+    position: relative;
+    top: auto;
+    will-change: transform;
+  }
+
+  @supports (animation-timeline: scroll()) {
+    .profile-card.is-drifting {
+      animation: sidebar-drift linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profile-card.is-drifting {
+    animation: none;
+    transform: none !important;
+  }
+}
