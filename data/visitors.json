@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04",
- "total": 30,
+ "updated": "2026-12-05",
+ "total": 41,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 26
+   "visitors": 36
   },
   {
    "code": "FR",
@@ -15,6 +15,11 @@
   {
    "code": "CN",
    "name": "China",
+   "visitors": 1
+  },
+  {
+   "code": "DE",
+   "name": "Germany",
    "visitors": 1
   }
  ]
