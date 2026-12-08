@@ -40,10 +40,58 @@
   background: var(--line);
 }
 
+.visitors-map {
+  position: relative;
+}
+
 .visitors-map svg {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.vis-pin {
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.vis-hit {
+  fill: transparent;
+}
+
+.vis-pin:focus-visible .vis-dot {
+  stroke: var(--text);
+  stroke-width: 1.8;
+}
+
+.vis-tip {
+  position: absolute;
+  z-index: 2;
+  max-width: 92%;
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  color: var(--text);
+  font-size: 0.78rem;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, calc(-100% - 8px));
+  transition: opacity 0.15s ease;
+}
+
+.vis-tip.is-below { transform: translate(-50%, 8px); }
+.vis-tip.is-left { transform: translate(-12px, calc(-100% - 8px)); }
+.vis-tip.is-left.is-below { transform: translate(-12px, 8px); }
+.vis-tip.is-right { transform: translate(calc(-100% + 12px), calc(-100% - 8px)); }
+.vis-tip.is-right.is-below { transform: translate(calc(-100% + 12px), 8px); }
+
+.vis-tip.is-on {
+  opacity: 1;
 }
 
 .vis-ocean { fill: var(--vis-ocean); }
@@ -106,7 +154,12 @@
   border-bottom: 0;
 }
 
-.vis-row:hover {
+.vis-row {
+  cursor: pointer;
+}
+
+.vis-row:hover,
+.vis-row.is-active {
   background: rgba(22, 132, 184, 0.08);
   background: color-mix(in srgb, var(--vis-dot) 10%, transparent);
 }
@@ -183,5 +236,5 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .vis-dot { transition: none; }
+  .vis-dot, .vis-tip { transition: none; }
 }
