@@ -1,11 +1,16 @@
 {
- "updated": "2026-12-08",
- "total": 50,
+ "updated": "2026-12-09",
+ "total": 57,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 44
+   "visitors": 46
+  },
+  {
+   "code": "CN",
+   "name": "China",
+   "visitors": 4
   },
   {
    "code": "FR",
@@ -13,8 +18,13 @@
    "visitors": 3
   },
   {
-   "code": "CN",
-   "name": "China",
+   "code": "BR",
+   "name": "Brazil",
+   "visitors": 1
+  },
+  {
+   "code": "CL",
+   "name": "Chile",
    "visitors": 1
   },
   {
@@ -27,9 +37,14 @@
   {
    "code": "AU",
    "city": "Melbourne",
-   "visitors": 44,
+   "visitors": 46,
    "lat": -37.81,
    "lon": 144.96
+  },
+  {
+   "code": "CN",
+   "city": "",
+   "visitors": 4
   },
   {
    "code": "FR",
@@ -37,7 +52,12 @@
    "visitors": 3
   },
   {
-   "code": "CN",
+   "code": "BR",
+   "city": "",
+   "visitors": 1
+  },
+  {
+   "code": "CL",
    "city": "",
    "visitors": 1
   },
