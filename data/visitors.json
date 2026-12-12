@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11",
- "total": 91,
+ "updated": "2026-12-12",
+ "total": 95,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 80
+   "visitors": 83
   },
   {
    "code": "CN",
@@ -31,13 +31,18 @@
    "code": "DE",
    "name": "Germany",
    "visitors": 1
+  },
+  {
+   "code": "SE",
+   "name": "Sweden",
+   "visitors": 1
   }
  ],
  "places": [
   {
    "code": "AU",
    "city": "Melbourne",
-   "visitors": 79,
+   "visitors": 82,
    "lat": -37.81,
    "lon": 144.96
   },
@@ -68,6 +73,11 @@
   },
   {
    "code": "DE",
+   "city": "",
+   "visitors": 1
+  },
+  {
+   "code": "SE",
    "city": "",
    "visitors": 1
   }
