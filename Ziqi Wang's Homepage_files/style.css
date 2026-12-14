@@ -11,7 +11,8 @@
   --shadow: 0 18px 45px rgba(17, 42, 70, 0.09);
   --strong: #17202c;
   --topbar-bg: rgba(11, 45, 77, 0.97);
-  --page-glow: radial-gradient(circle at 85% 8%, rgba(67, 166, 211, 0.11), transparent 27rem);
+  /* Only a trace of sky-blue light from the top-right corner. */
+  --page-glow: radial-gradient(ellipse 80rem 56rem at 100% 0%, rgba(125, 188, 222, 0.015), rgba(125, 188, 222, 0.005) 45%, transparent 78%);
   --panel-glass: rgba(255, 255, 255, 0.88);
   --panel-glass-strong: rgba(255, 255, 255, 0.94);
   --icon-surface: #f9fbfd;
@@ -19,21 +20,22 @@
 }
 
 :root[data-theme="dark"] {
-  --bg: #151c26;
-  --panel: #202a36;
-  --panel-soft: #293747;
+  --bg: #1a2230;
+  --panel: #232d3a;
+  --panel-soft: #2c394a;
   --text: #dce5ee;
   --muted: #9eacbb;
   --heading: #86d1f2;
   --accent: #51b8e2;
   --accent-strong: #7bcaf0;
-  --line: #334455;
-  --shadow: 0 18px 45px rgba(0, 0, 0, 0.24);
+  --line: #36475a;
+  --shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
   --strong: #f3f7fa;
   --topbar-bg: rgba(13, 32, 51, 0.97);
-  --page-glow: radial-gradient(circle at 85% 8%, rgba(45, 143, 190, 0.14), transparent 30rem);
-  --panel-glass: rgba(31, 42, 55, 0.9);
-  --panel-glass-strong: rgba(31, 42, 55, 0.95);
+  /* A gentle moonlit-blue glow from the top-right corner, fading out slowly across the page. */
+  --page-glow: radial-gradient(ellipse 85rem 60rem at 100% 0%, rgba(82, 150, 204, 0.17), rgba(82, 150, 204, 0.065) 45%, transparent 80%);
+  --panel-glass: rgba(35, 45, 58, 0.88);
+  --panel-glass-strong: rgba(35, 45, 58, 0.94);
   --icon-surface: rgba(255, 255, 255, 0.025);
   --avatar-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
   --global-theme-color: rgb(80, 181, 225);

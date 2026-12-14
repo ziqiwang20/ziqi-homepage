@@ -83,7 +83,9 @@
     return n;
   }
 
-  /* One dot per located city; everything else in a country is pooled at the country centre. */
+  /* One dot per located city; everything else in a country is pooled at the country centre.
+     Every dot is labelled with its country only: the dot's position shows where in the country
+     the visitors came from, without naming the city. */
   function mapPoints(countries, places) {
     var names = {}, pts = [], pooled = {}, hasCity = {};
     countries.forEach(function (c) { names[c.code] = c.name; });
@@ -92,7 +94,7 @@
       if (typeof p.lat === "number" && typeof p.lon === "number") {
         var xy = project(p.lat, p.lon);
         hasCity[p.code] = true;
-        pts.push({ code: p.code, label: p.city + ", " + names[p.code], visitors: p.visitors, x: xy[0], y: xy[1] });
+        pts.push({ code: p.code, label: names[p.code], visitors: p.visitors, x: xy[0], y: xy[1] });
       } else {
         pooled[p.code] = (pooled[p.code] || 0) + p.visitors;
       }
