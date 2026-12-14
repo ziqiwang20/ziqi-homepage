@@ -83,7 +83,9 @@
     return n;
   }
 
-  /* One dot per located city; everything else in a country is pooled at the country centre.
+  /* One dot per located city. Visitors without a shown city are pooled: into the country's
+     biggest city dot when it has one (so no misleading dot appears at the country's geographic
+     centre), otherwise into a single dot at the country centre.
      Every dot is labelled with its country only: the dot's position shows where in the country
      the visitors came from, without naming the city. */
   function mapPoints(countries, places) {
@@ -104,6 +106,12 @@
       if (!hasCity[c.code] && !pooled[c.code]) pooled[c.code] = c.visitors;
     });
     Object.keys(pooled).forEach(function (code) {
+      if (hasCity[code]) {
+        var biggest = null;
+        pts.forEach(function (q) { if (q.code === code && (!biggest || q.visitors > biggest.visitors)) biggest = q; });
+        biggest.visitors += pooled[code];
+        return;
+      }
       var p = M.pts[code];
       if (p) pts.push({ code: code, label: names[code], visitors: pooled[code], x: p[0], y: p[1] });
     });
