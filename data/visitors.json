@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15",
- "total": 112,
+ "updated": "2026-12-16",
+ "total": 113,
  "countries": [
   {
    "code": "AU",
@@ -35,6 +35,11 @@
   {
    "code": "SE",
    "name": "Sweden",
+   "visitors": 1
+  },
+  {
+   "code": "SG",
+   "name": "Singapore",
    "visitors": 1
   },
   {
@@ -83,6 +88,11 @@
   },
   {
    "code": "SE",
+   "city": "",
+   "visitors": 1
+  },
+  {
+   "code": "SG",
    "city": "",
    "visitors": 1
   },
