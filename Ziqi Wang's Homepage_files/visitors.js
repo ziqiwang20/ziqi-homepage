@@ -2,7 +2,7 @@
    Reads data/visitors.json (written twice a day by .github/workflows/update-visitors.yml).
    The widget stays hidden until that file exists. Add ?visitors-demo to the URL to preview with sample data.
    On wide screens it sits in the left sidebar; on narrow screens it moves to the end of the page, above the footer.
-   Dots sit at visitors' cities when the data has them ("places"), otherwise at country centres.
+   Dots sit at visitors' cities or states/provinces when the data has them ("places"), otherwise at country centres.
    Clicking a dot (or a row) selects that country: its row and all its dots are highlighted. */
 (function () {
   var box = document.getElementById("visitors");

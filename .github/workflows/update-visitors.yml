@@ -25,13 +25,13 @@ jobs:
       - name: Install GA client
         run: pip install "google-analytics-data>=0.18,<1"
 
-      - name: Cache GeoNames city list
+      - name: Cache GeoNames city and region lists
         uses: actions/cache@v4
         with:
           path: ~/.cache/geonames
-          key: geonames-cities1000-v1
+          key: geonames-cities1000-admin1-v2
 
-      - name: Export visitors by country and city
+      - name: Export visitors by country, region and city
         env:
           GA_CREDENTIALS: ${{ secrets.GA_CREDENTIALS }}
           GA_PROPERTY_ID: ${{ secrets.GA_PROPERTY_ID }}
