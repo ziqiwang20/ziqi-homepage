@@ -97,38 +97,22 @@
 .vis-ocean { fill: var(--vis-ocean); }
 .vis-land { fill: var(--vis-land); }
 
+/* One style for every dot: see-through fill with a crisp rim, so overlapping dots stay readable. */
 .vis-dot {
   fill: var(--vis-dot);
-  fill-opacity: 0.78;
-  stroke: var(--vis-ocean);
-  stroke-width: 0.8;
+  fill-opacity: 0.45;
+  stroke: var(--vis-dot);
+  stroke-opacity: 0.95;
+  stroke-width: 0.9;
   transition: fill-opacity 0.2s ease, stroke-width 0.2s ease;
 }
 
 .vis-dot.is-hot {
-  fill-opacity: 1;
+  fill-opacity: 0.8;
   stroke: var(--text);
   stroke-width: 1.8;
 }
 
-/* Large dots: translucent centre, clearer rim, so nearby city dots show through. */
-.vis-dot.is-ring {
-  fill: url(#vis-ring-fill);
-  fill-opacity: 1;
-  stroke: var(--vis-dot);
-  stroke-opacity: 0.85;
-  stroke-width: 1;
-}
-
-.vis-dot.is-ring.is-hot {
-  stroke: var(--text);
-  stroke-opacity: 1;
-  stroke-width: 1.4;
-}
-
-.vis-ring-0 { stop-color: var(--vis-dot); stop-opacity: 0.1; }
-.vis-ring-1 { stop-color: var(--vis-dot); stop-opacity: 0.2; }
-.vis-ring-2 { stop-color: var(--vis-dot); stop-opacity: 0.5; }
 
 .visitors-sum {
   display: flex;
