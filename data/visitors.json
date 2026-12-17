@@ -1,11 +1,11 @@
 {
  "updated": "2026-12-17",
- "total": 120,
+ "total": 121,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 104
+   "visitors": 105
   },
   {
    "code": "CN",
@@ -52,7 +52,7 @@
   {
    "code": "AU",
    "city": "Melbourne",
-   "visitors": 101,
+   "visitors": 102,
    "lat": -37.81,
    "lon": 144.96
   },
