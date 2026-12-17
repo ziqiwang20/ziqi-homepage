@@ -86,11 +86,11 @@
   /* One dot per located city. Visitors without a shown city are pooled: into the country's
      biggest city dot when it has one (so no misleading dot appears at the country's geographic
      centre), otherwise into a single dot at the country centre.
-     Every dot is labelled with its country only: the dot's position shows where in the country
-     the visitors came from, without naming the city. */
+     Every dot is labelled with its country and the country's total: the dot's position (and size)
+     shows where in the country visitors came from, but counts are always reported per country. */
   function mapPoints(countries, places) {
-    var names = {}, pts = [], pooled = {}, hasCity = {};
-    countries.forEach(function (c) { names[c.code] = c.name; });
+    var names = {}, totals = {}, pts = [], pooled = {}, hasCity = {};
+    countries.forEach(function (c) { names[c.code] = c.name; totals[c.code] = c.visitors; });
     (places || []).forEach(function (p) {
       if (!names[p.code] || !(p.visitors > 0)) return;
       if (typeof p.lat === "number" && typeof p.lon === "number") {
@@ -115,6 +115,7 @@
       var p = M.pts[code];
       if (p) pts.push({ code: code, label: names[code], visitors: pooled[code], x: p[0], y: p[1] });
     });
+    pts.forEach(function (q) { q.total = totals[q.code]; });
     return pts.sort(function (a, b) { return b.visitors - a.visitors; }); /* big dots drawn first, underneath */
   }
 
@@ -146,7 +147,7 @@
       var cx = p.x.toFixed(1), cy = p.y.toFixed(1);
       var g = svgNode("g", {
         "class": "vis-pin", "data-code": p.code, tabindex: "0", role: "button",
-        "aria-label": p.label + ": " + p.visitors.toLocaleString("en") + " visitors"
+        "aria-label": p.label + ": " + p.total.toLocaleString("en") + " visitors"
       });
       g.appendChild(svgNode("circle", { "class": "vis-hit", cx: cx, cy: cy, r: Math.max(r, 7).toFixed(1) }));
       g.appendChild(svgNode("circle", { "class": "vis-dot", cx: cx, cy: cy, r: r.toFixed(1) }));
@@ -206,7 +207,7 @@
     function showTip(g) {
       if (!g) { tip.classList.remove("is-on"); return; }
       var p = g.visPoint;
-      tip.textContent = p.label + " · " + p.visitors.toLocaleString("en");
+      tip.textContent = p.label + " · " + p.total.toLocaleString("en");
       tip.style.left = (p.x / M.w * 100).toFixed(2) + "%";
       tip.style.top = (p.y / M.h * 100).toFixed(2) + "%";
       tip.classList.toggle("is-below", p.y / M.h < 0.3);
