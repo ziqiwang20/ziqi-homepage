@@ -139,18 +139,28 @@
     svg.appendChild(svgNode("path", { "class": "vis-ocean", d: M.sphere }));
     svg.appendChild(svgNode("path", { "class": "vis-land", d: M.land }));
 
+    /* Big dots get a soft ring fill (clear centre, stronger rim) so smaller city dots
+       beneath or beside them stay visible. Stop colours come from CSS (--vis-dot). */
+    var defs = svgNode("defs", {});
+    var grad = svgNode("radialGradient", { id: "vis-ring-fill", cx: "50%", cy: "50%", r: "50%" });
+    [["0%", "vis-ring-0"], ["55%", "vis-ring-1"], ["100%", "vis-ring-2"]].forEach(function (s) {
+      grad.appendChild(svgNode("stop", { offset: s[0], "class": s[1] }));
+    });
+    defs.appendChild(grad);
+    svg.appendChild(defs);
+
     var pts = mapPoints(countries, data.places);
     var dotMax = pts.reduce(function (m, p) { return Math.max(m, p.visitors); }, 1);
     var pins = [];
     pts.forEach(function (p) {
-      var r = 2.2 + Math.sqrt(p.visitors / dotMax) * 7.5;
+      var r = 2.2 + Math.sqrt(p.visitors / dotMax) * 5.3;
       var cx = p.x.toFixed(1), cy = p.y.toFixed(1);
       var g = svgNode("g", {
         "class": "vis-pin", "data-code": p.code, tabindex: "0", role: "button",
         "aria-label": p.label + ": " + p.total.toLocaleString("en") + " visitors"
       });
       g.appendChild(svgNode("circle", { "class": "vis-hit", cx: cx, cy: cy, r: Math.max(r, 7).toFixed(1) }));
-      g.appendChild(svgNode("circle", { "class": "vis-dot", cx: cx, cy: cy, r: r.toFixed(1) }));
+      g.appendChild(svgNode("circle", { "class": r >= 4.5 ? "vis-dot is-ring" : "vis-dot", cx: cx, cy: cy, r: r.toFixed(1) }));
       g.visPoint = p;
       pins.push(g);
       svg.appendChild(g);

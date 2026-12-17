@@ -111,6 +111,25 @@
   stroke-width: 1.8;
 }
 
+/* Large dots: translucent centre, clearer rim, so nearby city dots show through. */
+.vis-dot.is-ring {
+  fill: url(#vis-ring-fill);
+  fill-opacity: 1;
+  stroke: var(--vis-dot);
+  stroke-opacity: 0.85;
+  stroke-width: 1;
+}
+
+.vis-dot.is-ring.is-hot {
+  stroke: var(--text);
+  stroke-opacity: 1;
+  stroke-width: 1.4;
+}
+
+.vis-ring-0 { stop-color: var(--vis-dot); stop-opacity: 0.1; }
+.vis-ring-1 { stop-color: var(--vis-dot); stop-opacity: 0.2; }
+.vis-ring-2 { stop-color: var(--vis-dot); stop-opacity: 0.5; }
+
 .visitors-sum {
   display: flex;
   justify-content: space-around;
