@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16",
- "total": 118,
+ "updated": "2026-12-17",
+ "total": 120,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 102
+   "visitors": 104
   },
   {
    "code": "CN",
@@ -52,14 +52,9 @@
   {
    "code": "AU",
    "city": "Melbourne",
-   "visitors": 99,
+   "visitors": 101,
    "lat": -37.81,
    "lon": 144.96
-  },
-  {
-   "code": "CN",
-   "city": "",
-   "visitors": 7
   },
   {
    "code": "AU",
@@ -69,24 +64,65 @@
    "lon": 151.21
   },
   {
-   "code": "FR",
+   "code": "CN",
    "city": "",
    "visitors": 3
   },
   {
+   "code": "CN",
+   "city": "",
+   "visitors": 2,
+   "lat": 24.48,
+   "lon": 118.08
+  },
+  {
+   "code": "CN",
+   "city": "",
+   "visitors": 2,
+   "lat": 30.29,
+   "lon": 120.16
+  },
+  {
+   "code": "FR",
+   "city": "",
+   "visitors": 2,
+   "lat": 48.58,
+   "lon": 7.75
+  },
+  {
    "code": "AU",
    "city": "",
-   "visitors": 1
+   "visitors": 1,
+   "lat": -27.47,
+   "lon": 153.03
   },
   {
    "code": "BR",
    "city": "",
-   "visitors": 1
+   "visitors": 1,
+   "lat": -22.91,
+   "lon": -43.18
   },
   {
    "code": "CL",
    "city": "",
-   "visitors": 1
+   "visitors": 1,
+   "lat": -53.16,
+   "lon": -70.91
+  },
+  {
+   "code": "SG",
+   "city": "",
+   "visitors": 1,
+   "lat": 1.29,
+   "lon": 103.85
+  },
+  {
+   "code": "US",
+   "city": "",
+   "visitors": 1,
+   "lat": 30.33,
+   "lon": -81.66
   },
   {
    "code": "DE",
@@ -94,20 +130,15 @@
    "visitors": 1
   },
   {
+   "code": "FR",
+   "city": "",
+   "visitors": 1
+  },
+  {
    "code": "SE",
-   "city": "",
-   "visitors": 1
-  },
-  {
-   "code": "SG",
-   "city": "",
-   "visitors": 1
-  },
-  {
-   "code": "US",
    "city": "",
    "visitors": 1
   }
  ],
- "credits": "City locations: GeoNames (CC BY 4.0)"
+ "credits": "Locations: GeoNames (CC BY 4.0)"
 }
