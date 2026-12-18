@@ -973,3 +973,46 @@ h3 {
     transform: none !important;
   }
 }
+
+/* Home page news: show the newest five, scroll inside the box for the rest.
+   news-scroll.js sets the exact height to five items; 15em is the no-JS fallback. */
+.news-scroll {
+  max-height: 15em;
+  overflow-y: auto;
+  padding-right: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+  outline: none;
+}
+
+.news-scroll:focus-visible {
+  box-shadow: 0 0 0 2px var(--line);
+  border-radius: 6px;
+}
+
+.news-scroll .news-list {
+  margin: 0;
+}
+
+.news-scroll .news-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Soft fade at the bottom edge hints that there is more; it goes away at the end. */
+.news-scroll.has-more {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 30px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 30px), transparent);
+}
+
+.news-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.news-scroll::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 3px;
+}
+
+.news-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
