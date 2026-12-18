@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17",
- "total": 121,
+ "updated": "2026-12-18",
+ "total": 124,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 105
+   "visitors": 106
   },
   {
    "code": "CN",
@@ -16,6 +16,16 @@
    "code": "FR",
    "name": "France",
    "visitors": 3
+  },
+  {
+   "code": "SG",
+   "name": "Singapore",
+   "visitors": 2
+  },
+  {
+   "code": "US",
+   "name": "United States",
+   "visitors": 2
   },
   {
    "code": "BR",
@@ -36,23 +46,13 @@
    "code": "SE",
    "name": "Sweden",
    "visitors": 1
-  },
-  {
-   "code": "SG",
-   "name": "Singapore",
-   "visitors": 1
-  },
-  {
-   "code": "US",
-   "name": "United States",
-   "visitors": 1
   }
  ],
  "places": [
   {
    "code": "AU",
    "city": "Melbourne",
-   "visitors": 102,
+   "visitors": 103,
    "lat": -37.81,
    "lon": 144.96
   },
@@ -90,6 +90,13 @@
    "lon": 7.75
   },
   {
+   "code": "SG",
+   "city": "",
+   "visitors": 2,
+   "lat": 1.29,
+   "lon": 103.85
+  },
+  {
    "code": "AU",
    "city": "",
    "visitors": 1,
@@ -111,18 +118,18 @@
    "lon": -70.91
   },
   {
-   "code": "SG",
-   "city": "",
-   "visitors": 1,
-   "lat": 1.29,
-   "lon": 103.85
-  },
-  {
    "code": "US",
    "city": "",
    "visitors": 1,
    "lat": 30.33,
    "lon": -81.66
+  },
+  {
+   "code": "US",
+   "city": "",
+   "visitors": 1,
+   "lat": 35.23,
+   "lon": -80.84
   },
   {
    "code": "DE",
