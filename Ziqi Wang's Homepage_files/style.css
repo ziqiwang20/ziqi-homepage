@@ -974,10 +974,10 @@ h3 {
   }
 }
 
-/* Home page news: show the newest five, scroll inside the box for the rest.
-   news-scroll.js sets the exact height to five items; 15em is the no-JS fallback. */
+/* Home page news: show the newest four, scroll inside the box for the rest.
+   news-scroll.js sets the exact height to four items; 12.5em is the no-JS fallback. */
 .news-scroll {
-  max-height: 15em;
+  max-height: 12.5em;
   overflow-y: auto;
   padding-right: 8px;
   scrollbar-width: thin;
