@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "total": 126,
  "countries": [
   {
@@ -76,6 +76,13 @@
    "lon": 118.08
   },
   {
+   "code": "SG",
+   "city": "",
+   "visitors": 2,
+   "lat": 1.29,
+   "lon": 103.85
+  },
+  {
    "code": "CN",
    "city": "",
    "visitors": 2,
@@ -88,13 +95,6 @@
    "visitors": 2,
    "lat": 48.58,
    "lon": 7.75
-  },
-  {
-   "code": "SG",
-   "city": "",
-   "visitors": 2,
-   "lat": 1.29,
-   "lon": 103.85
   },
   {
    "code": "AU",
