@@ -1,11 +1,11 @@
 {
  "updated": "2026-12-19",
- "total": 126,
+ "total": 130,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 107
+   "visitors": 110
   },
   {
    "code": "CN",
@@ -20,7 +20,7 @@
   {
    "code": "SG",
    "name": "Singapore",
-   "visitors": 2
+   "visitors": 3
   },
   {
    "code": "US",
@@ -52,7 +52,7 @@
   {
    "code": "AU",
    "city": "Melbourne",
-   "visitors": 103,
+   "visitors": 106,
    "lat": -37.81,
    "lon": 144.96
   },
@@ -62,6 +62,13 @@
    "visitors": 3,
    "lat": -33.87,
    "lon": 151.21
+  },
+  {
+   "code": "SG",
+   "city": "Singapore",
+   "visitors": 3,
+   "lat": 1.29,
+   "lon": 103.85
   },
   {
    "code": "CN",
@@ -74,13 +81,6 @@
    "visitors": 2,
    "lat": 24.48,
    "lon": 118.08
-  },
-  {
-   "code": "SG",
-   "city": "",
-   "visitors": 2,
-   "lat": 1.29,
-   "lon": 103.85
   },
   {
    "code": "CN",
