@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20",
- "total": 130,
+ "updated": "2026-12-21",
+ "total": 140,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 110
+   "visitors": 119
   },
   {
    "code": "CN",
@@ -43,6 +43,11 @@
    "visitors": 1
   },
   {
+   "code": "PL",
+   "name": "Poland",
+   "visitors": 1
+  },
+  {
    "code": "SE",
    "name": "Sweden",
    "visitors": 1
@@ -52,14 +57,14 @@
   {
    "code": "AU",
    "city": "Melbourne",
-   "visitors": 106,
+   "visitors": 114,
    "lat": -37.81,
    "lon": 144.96
   },
   {
    "code": "AU",
    "city": "Sydney",
-   "visitors": 3,
+   "visitors": 4,
    "lat": -33.87,
    "lon": 151.21
   },
@@ -130,6 +135,13 @@
    "visitors": 1,
    "lat": 41.79,
    "lon": 123.43
+  },
+  {
+   "code": "PL",
+   "city": "",
+   "visitors": 1,
+   "lat": 52.23,
+   "lon": 21.01
   },
   {
    "code": "US",
