@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-22",
- "total": 171,
+ "updated": "2026-12-23",
+ "total": 175,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 149
+   "visitors": 152
   },
   {
    "code": "CN",
    "name": "China",
-   "visitors": 8
+   "visitors": 9
   },
   {
    "code": "FR",
@@ -57,9 +57,16 @@
   {
    "code": "AU",
    "city": "Melbourne",
-   "visitors": 144,
+   "visitors": 147,
    "lat": -37.81,
    "lon": 144.96
+  },
+  {
+   "code": "CN",
+   "city": "Fuzhou",
+   "visitors": 4,
+   "lat": 26.06,
+   "lon": 119.31
   },
   {
    "code": "AU",
@@ -67,13 +74,6 @@
    "visitors": 4,
    "lat": -33.87,
    "lon": 151.21
-  },
-  {
-   "code": "CN",
-   "city": "Fuzhou",
-   "visitors": 3,
-   "lat": 26.06,
-   "lon": 119.31
   },
   {
    "code": "SG",
@@ -85,14 +85,14 @@
   {
    "code": "CN",
    "city": "",
-   "visitors": 3
+   "visitors": 3,
+   "lat": 30.29,
+   "lon": 120.16
   },
   {
    "code": "CN",
    "city": "",
-   "visitors": 2,
-   "lat": 30.29,
-   "lon": 120.16
+   "visitors": 3
   },
   {
    "code": "FR",
