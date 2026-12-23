@@ -1,11 +1,11 @@
 {
  "updated": "2026-12-23",
- "total": 175,
+ "total": 180,
  "countries": [
   {
    "code": "AU",
    "name": "Australia",
-   "visitors": 152
+   "visitors": 156
   },
   {
    "code": "CN",
@@ -25,7 +25,7 @@
   {
    "code": "US",
    "name": "United States",
-   "visitors": 2
+   "visitors": 3
   },
   {
    "code": "BR",
@@ -57,7 +57,7 @@
   {
    "code": "AU",
    "city": "Melbourne",
-   "visitors": 147,
+   "visitors": 151,
    "lat": -37.81,
    "lon": 144.96
   },
@@ -149,6 +149,13 @@
    "visitors": 1,
    "lat": 30.33,
    "lon": -81.66
+  },
+  {
+   "code": "US",
+   "city": "",
+   "visitors": 1,
+   "lat": 40.71,
+   "lon": -74.01
   },
   {
    "code": "US",
