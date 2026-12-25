@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-25",
- "total": 180,
+ "total": 181,
  "countries": [
   {
    "code": "AU",
@@ -13,6 +13,11 @@
    "visitors": 9
   },
   {
+   "code": "US",
+   "name": "United States",
+   "visitors": 4
+  },
+  {
    "code": "FR",
    "name": "France",
    "visitors": 3
@@ -20,11 +25,6 @@
   {
    "code": "SG",
    "name": "Singapore",
-   "visitors": 3
-  },
-  {
-   "code": "US",
-   "name": "United States",
    "visitors": 3
   },
   {
@@ -163,6 +163,13 @@
    "visitors": 1,
    "lat": 35.23,
    "lon": -80.84
+  },
+  {
+   "code": "US",
+   "city": "",
+   "visitors": 1,
+   "lat": 36.85,
+   "lon": -75.98
   },
   {
    "code": "DE",
