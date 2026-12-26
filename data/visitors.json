@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-26",
- "total": 182,
+ "total": 183,
  "countries": [
   {
    "code": "AU",
@@ -15,7 +15,7 @@
   {
    "code": "US",
    "name": "United States",
-   "visitors": 4
+   "visitors": 5
   },
   {
    "code": "FR",
@@ -183,6 +183,11 @@
   },
   {
    "code": "SE",
+   "city": "",
+   "visitors": 1
+  },
+  {
+   "code": "US",
    "city": "",
    "visitors": 1
   }
