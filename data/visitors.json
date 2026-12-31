@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30",
- "total": 188,
+ "updated": "2026-12-31",
+ "total": 190,
  "countries": [
   {
    "code": "AU",
@@ -15,12 +15,12 @@
   {
    "code": "US",
    "name": "United States",
-   "visitors": 6
+   "visitors": 7
   },
   {
    "code": "FR",
    "name": "France",
-   "visitors": 4
+   "visitors": 5
   },
   {
    "code": "SG",
@@ -98,6 +98,13 @@
    "code": "FR",
    "city": "",
    "visitors": 2,
+   "lat": 48.85,
+   "lon": 2.35
+  },
+  {
+   "code": "FR",
+   "city": "",
+   "visitors": 2,
    "lat": 48.58,
    "lon": 7.75
   },
@@ -149,18 +156,18 @@
    "lon": 8.68
   },
   {
-   "code": "FR",
-   "city": "",
-   "visitors": 1,
-   "lat": 48.85,
-   "lon": 2.35
-  },
-  {
    "code": "PL",
    "city": "",
    "visitors": 1,
    "lat": 52.23,
    "lon": 21.01
+  },
+  {
+   "code": "US",
+   "city": "",
+   "visitors": 1,
+   "lat": 34.05,
+   "lon": -118.24
   },
   {
    "code": "US",
