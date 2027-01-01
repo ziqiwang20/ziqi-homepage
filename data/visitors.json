@@ -1,6 +1,6 @@
 {
  "updated": "2027-01-01",
- "total": 192,
+ "total": 194,
  "countries": [
   {
    "code": "AU",
@@ -25,7 +25,7 @@
   {
    "code": "SG",
    "name": "Singapore",
-   "visitors": 4
+   "visitors": 5
   },
   {
    "code": "DE",
@@ -35,6 +35,11 @@
   {
    "code": "BR",
    "name": "Brazil",
+   "visitors": 1
+  },
+  {
+   "code": "CA",
+   "name": "Canada",
    "visitors": 1
   },
   {
@@ -62,6 +67,13 @@
    "lon": 144.96
   },
   {
+   "code": "SG",
+   "city": "Singapore",
+   "visitors": 5,
+   "lat": 1.29,
+   "lon": 103.85
+  },
+  {
    "code": "CN",
    "city": "Fuzhou",
    "visitors": 4,
@@ -74,13 +86,6 @@
    "visitors": 4,
    "lat": -33.87,
    "lon": 151.21
-  },
-  {
-   "code": "SG",
-   "city": "Singapore",
-   "visitors": 4,
-   "lat": 1.29,
-   "lon": 103.85
   },
   {
    "code": "CN",
@@ -133,6 +138,13 @@
    "visitors": 1,
    "lat": -22.91,
    "lon": -43.18
+  },
+  {
+   "code": "CA",
+   "city": "",
+   "visitors": 1,
+   "lat": 49.25,
+   "lon": -123.12
   },
   {
    "code": "CL",
