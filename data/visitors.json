@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01",
- "total": 194,
+ "updated": "2027-01-02",
+ "total": 195,
  "countries": [
   {
    "code": "AU",
@@ -15,7 +15,7 @@
   {
    "code": "US",
    "name": "United States",
-   "visitors": 7
+   "visitors": 8
   },
   {
    "code": "FR",
@@ -100,6 +100,11 @@
    "lon": 120.16
   },
   {
+   "code": "US",
+   "city": "",
+   "visitors": 3
+  },
+  {
    "code": "FR",
    "city": "",
    "visitors": 2,
@@ -112,11 +117,6 @@
    "visitors": 2,
    "lat": 48.58,
    "lon": 7.75
-  },
-  {
-   "code": "US",
-   "city": "",
-   "visitors": 2
   },
   {
    "code": "AU",
